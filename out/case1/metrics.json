@@ -1,0 +1,50 @@
+{
+  "shape": [
+    182,
+    701,
+    3
+  ],
+  "pairs": [
+    {
+      "pair": [
+        1,
+        0
+      ],
+      "matches": 449,
+      "inlier_ratio": 0.9933184855233853,
+      "reprojection_px": 0.0012396811692835293
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "matches": 407,
+      "inlier_ratio": 1.0,
+      "reprojection_px": 0.00045599878169370585
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "matches": 431,
+      "inlier_ratio": 1.0,
+      "reprojection_px": 0.00015056739742049907
+    }
+  ],
+  "dlt_frobenius": 6.963087809022395e-14,
+  "stitcher_status": 0,
+  "ar": {
+    "1": {
+      "frames": 12,
+      "tracked": 12,
+      "fps": 56.74677814094225
+    },
+    "0.4": {
+      "frames": 12,
+      "tracked": 12,
+      "fps": 58.69117449915417
+    }
+  }
+}
